@@ -1,11 +1,31 @@
+> ⚠️ **Проект архивирован.**
+>
+> Разработка перенесена в **[AEGIS](https://github.com/ismagilov99/aegis)** — полную
+> архитектурную переработку с модульной структурой (7 пакетов), 62 автоматическими
+> тестами, CI/CD через GitHub Actions, SARIF-отчётностью и live-веб-дашбордом.
+>
+> Этот репозиторий сохранён как историческая версия и точка отсчёта эволюции.
+
+---
+
 # termux-utils — системный монитор и сетевой аудитор для Termux
 
 Два профессиональных инструмента для Android:
+
 - **System Monitor & Task Manager** — мониторинг ресурсов, управление процессами, темы оформления.
-- **Network Security Auditor** — многопоточный сканер сети с проверкой уязвимостей, CVE, отчётами HTML/JSON/PDF.
+- **Network Security Auditor** — многопоточный сканер сети с проверкой уязвимостей, CVE, отчётами HTML/JSON.
 
 ## Установка
+
 ```bash
-git clone https://github.com/ваш_ник/termux-utils.git
+git clone https://github.com/ismagilov99/termux-utils.git
 cd termux-utils
 chmod +x *.py
+```
+
+## Состав
+
+- `net_audit.py` — сетевой аудит (монолитная реализация).
+- `sysmon.py` — системный мониторинг (монолитная реализация).
+
+> Обе реализации полностью переработаны в [AEGIS](https://github.com/ismagilov99/aegis).
